@@ -10,7 +10,10 @@
 
 Redbeard Solutions is a veteran-owned technology firm bridging the gap between physical hardware and digital intelligence. From AI-assisted development to luxury smart home integration, we deliver future-proof results.
 
-This website was entirely designed, coded, and deployed using AI-assisted development - a demonstration of our commitment to cutting-edge technology integration.
+This website was designed, coded, and deployed using AI-assisted development—a
+demonstration of our commitment to practical technology integration. The
+original workflow used Claude/OpenClaw through Telegram; ongoing development is
+now managed in Codex.
 
 ---
 
@@ -45,56 +48,39 @@ This website was entirely designed, coded, and deployed using AI-assisted develo
 
 ## AI Development Workflow
 
-This project demonstrates a **100% AI-assisted development** approach to web development.
+The active development workflow is:
 
-### Tools & Platforms Used
+```text
+Request → Inspect → Edit → Test → Review → Commit → Push → Deploy
+```
 
-#### Claude / OpenClaw AI Assistant
-- **Primary Development Tool:** All code, content, and deployment orchestrated via AI agent
-- **Communication:** Telegram integration for seamless prompting
-- **Multi-Modal Capabilities:** Browser automation, file operations, code generation
+- Codex may inspect, edit, and test the local project.
+- Commits are created only when explicitly requested.
+- Pushes are performed only when explicitly requested.
+- GitHub Pages deploys the static site after `main` is pushed.
+- Social-media content is handled separately and is not part of this
+  repository's publishing workflow.
 
-#### Workflow Components
-
-1. **Code Generation**
-   - Natural language prompting → executable code
-   - Pattern following across codebase
-   - Idempotent, reversible operations
-
-2. **Prompting Strategies**
-   ```
-   • Iterative refinement - Start broad, narrow down
-   • Pattern reference - "Match [existing_file] style"
-   • Constraint expression - "Never use X", "Always Y"
-   • Context preservation - Reference memory files for consistency
-   ```
-
-3. **Browser Automation**
-   - Automated git commits and pushes
-   - Automated social posting (X.com) for blog announcements
-   - Testing via browser snapshots
-
-4. **Content Workflow**
-   ```
-   Draft → Edit → Review → Commit → Deploy → Announce
-     ↑                                  ↑
-     └──── All via AI Prompt ─────┘
-   ```
+Project-specific agent instructions are in [`AGENTS.md`](AGENTS.md), and
+deployment details are in [`DEPLOYMENT.md`](DEPLOYMENT.md).
 
 ---
 
 ## Project Structure
 
 ```
-redbeard_website/
+redbeard-solutions/
 ├── README.md                    # This file
+├── AGENTS.md                    # Codex project instructions
+├── DEPLOYMENT.md                # GitHub Pages deployment workflow
 ├── index.html                   # Main landing page
 ├── blog.html                    # Blog archive/index
 ├── blog-post-1.html ...         # Individual blog entries
 ├── style.css                    # Main stylesheet
 ├── script.js                    # Client-side interactivity
-├── logo.png                     # Site branding
-├── DEPLOYMENT.md                # Deployment configuration
+├── RBS-logo-small.jpeg          # Site branding
+├── docs/
+│   └── BLOG_PUBLISHING.md       # Repeatable blog workflow
 └── demos/                       # Project demonstrations
     ├── next-gen-catalyst/       # Forge dashboard demo
     └── next-gen-impact/         # Impact calculator
@@ -106,13 +92,13 @@ redbeard_website/
 
 ### Publishing a Blog Post
 
-1. **Create entry:** `redbeard_website/blog-post-N.html` (copy previous format)
+1. **Create entry:** `blog-post-N.html` (copy the newest post's structure)
 2. **Update navigation:** Link from previous post, add to blog.html index
-3. **Commit:** Git add → commit → push
-4. **Deploy:** Automatic via GitHub Pages
-5. **Announce:** Browser automation posts to X.com automatically
+3. **Review:** Proofread, check links, and preview affected pages
+4. **Commit and push:** Only when each action is explicitly requested
+5. **Deploy:** Automatic via GitHub Pages after the push to `main`
 
-Full workflow documented in: `memory/2026-03-02-blog-x-pipeline.md`
+Full workflow: [`docs/BLOG_PUBLISHING.md`](docs/BLOG_PUBLISHING.md)
 
 ---
 
@@ -123,8 +109,8 @@ This project follows Redbeard Solutions' core principles:
 1. **Idempotent Operations** - Safe to run multiple times
 2. **Testable & Reversible** - Can undo any change
 3. **Pattern Consistency** - New code matches existing patterns
-4. **Documentation** - Workflows captured inmemory/
-5. **Autonomous Execution** - AI can operate without supervision
+4. **Documentation** - Workflows are kept in the repository
+5. **Controlled Publishing** - Commits and pushes require explicit approval
 
 ---
 
@@ -132,13 +118,12 @@ This project follows Redbeard Solutions' core principles:
 
 **Built by:** Redbeard Solutions | AI-Driven Technology Integration
 
-**Method:** 100% AI-assisted development (Claude/OpenClaw)
+**Method:** AI-assisted development (originally Claude/OpenClaw; now Codex)
 
 **License:** ISC / MIT
 
-**Questions?** Contact via Telegram or submit to repository issues.
+**Questions?** Use the contact options on the live site or submit a repository issue.
 
 ---
 
-*Last Updated: 2026-03-03*
-*Built with Claude/OpenClaw AI assistance*
+*Workflow documentation updated: 2026-07-23*
