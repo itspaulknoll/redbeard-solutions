@@ -409,7 +409,7 @@ footer p { margin: 0; font-size: 0.9rem; }
     
     /* Specific override for blog pages to ensure title clears the header */
     .blog-main { 
-        padding-top: 180px; 
+        padding-top: 220px;
     }
 
     /* Responsive adjustments for blog navigation */

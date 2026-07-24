@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://assets.calendly.com; style-src 'self' 'unsafe-inline' https://assets.calendly.com; img-src 'self' data: https:; connect-src 'self' https:; frame-src 'self' https:;">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>From Telegram to Codex: Migrating an AI-Assisted Website Workflow - Redbeard Solutions Blog</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo" style="display:flex; align-items:center;"><a href="index.html" style="text-decoration:none; color:inherit; display:flex; align-items:center;"><img src="RBS-logo-small.jpeg" alt="Redbeard Solutions" style="height: 32px; width: 32px; margin-right: 12px; border-radius: 6px;"> Redbeard <span style="margin-left:5px; color: var(--accent-color);">Solutions</span></a></div>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="index.html#about">About</a></li>
+                <li><a href="index.html#services">Services</a></li>
+                <li><a href="index.html#testimonials">Reviews</a></li>
+                <li><a href="index.html#contact">Contact</a></li>
+                <li><a href="blog.html">Blog</a></li>
+                <li><a href="capabilities.html">Capabilities</a></li>
+                <li><a href="team.html">Our Team</a></li>
+                <li><a href="javascript:void(0);" onclick="document.getElementById('square-modal').style.display='flex'; document.body.style.overflow='hidden';" id="nav-pay-action" class="cta-button" data-url="https://square.link/u/UMABqVwS?src=embd" style="padding: 0.5rem 1.2rem; font-size: 0.9rem; background-color: #006aff; color: white;">Pay Now</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main class="blog-main">
+        <article class="blog-post">
+            <header>
+                <h1>From Telegram to Codex: Migrating an AI-Assisted Website Workflow</h1>
+                <p class="post-meta">Published on <time datetime="2026-07-24">July 24, 2026</time> by <span class="author" rel="author">Redbeard Solutions</span></p>
+            </header>
+            <section class="post-content">
+                <p>This website began with an unusual but effective development loop: describe a change in a Telegram chat, let an OpenClaw-based assistant update the code, push the result to GitHub, and allow GitHub Pages to deploy it. The workflow worked. Our goal was not to replace a successful website or redesign its hosting architecture. It was to move the collaboration layer into Codex while preserving everything that was already reliable.</p>
+
+                <h2>A Workflow Migration, Not a Rebuild</h2>
+                <p>The first decision was the most important: separate the product from the process used to maintain it. The product is a dependency-free static website built with HTML, CSS, and JavaScript. Its production path is intentionally simple: the public repository's <code>main</code> branch is published through GitHub Pages and connected to our custom domain.</p>
+                <p>None of that needed to change. Replacing the technology stack merely because the development interface changed would have added risk without creating value. Instead, we kept the hosting, repository, domain, and site structure intact and focused only on making the new working relationship explicit.</p>
+
+                <h2>Turning Assumptions Into Repository Knowledge</h2>
+                <p>The old process carried useful context, but some of it lived outside the repository. The README referred to deployment notes and an automated social-posting pipeline that were not actually present in the project. That is a warning sign in any handoff: when the documented workflow depends on missing files or external memory, the next operator has to guess.</p>
+                <p>We closed that gap by documenting the operating model alongside the code:</p>
+                <ul>
+                    <li><strong>Project instructions</strong> define the architecture, implementation conventions, validation expectations, and safety boundaries.</li>
+                    <li><strong>Deployment documentation</strong> records the GitHub Pages configuration, local preview process, release steps, and rollback plan.</li>
+                    <li><strong>A blog publishing checklist</strong> captures the repeatable details that are easy to miss, including archive placement and previous/next article navigation.</li>
+                </ul>
+                <p>The result is not just better documentation. It is portable context. A fresh workspace can now understand how the project should be handled without relying on a particular chat history.</p>
+
+                <h2>Human Control at the Release Boundary</h2>
+                <p>AI-assisted development is most useful when autonomy and authority are clearly separated. In the new workflow, the assistant may inspect files, make requested edits, and test locally. Creating a commit and pushing it to the public repository are separate actions, and each requires an explicit instruction.</p>
+                <p>That boundary matters because a push to <code>main</code> is also a production release. Treating “edit,” “commit,” and “push” as distinct approvals creates natural review points without slowing down the exploratory work that AI handles well.</p>
+
+                <h2>Designing for a Public Repository</h2>
+                <p>The migration documentation was reviewed with the same assumption as the website itself: anything committed may become public. We checked for credentials, tokens, private network details, customer information, and unnecessary account data before publishing. The project instructions are public by design, making the rules auditable while keeping sensitive information out of the repository entirely.</p>
+                <p>We also documented a backout plan before the first migration commit. An unpushed commit cannot affect production. If a pushed change causes a problem, the preferred response is a new <code>git revert</code> commit, local verification, and an explicitly approved push. This preserves history and provides a clear path back to a known-good state.</p>
+
+                <h2>Proving the New Loop</h2>
+                <p>With the documentation reviewed, we committed it locally, checked the exact staged snapshot, and then pushed only after a separate approval. GitHub Pages completed the deployment successfully, the custom domain continued to respond normally, and the deployed files confirmed that the intended commit reached production.</p>
+                <p>That small release exercised the complete migrated workflow without changing the customer-facing design. It gave us a low-risk way to prove that local collaboration, version control, deployment, verification, and rollback planning all fit together.</p>
+
+                <h2>The Practical Lesson</h2>
+                <p>Good workflow migrations preserve what is already dependable and make hidden assumptions visible. The most valuable change was not switching from one AI interface to another. It was converting an informal process into a documented, testable, and reversible operating model.</p>
+                <p>Our development conversation now happens in a new place, but the principles remain the same: use AI to move quickly, keep people in control of production boundaries, and leave the project easier for the next collaborator to understand.</p>
+            </section>
+            <section class="post-navigation-reader-safe">
+                <div class="nav-group">
+                    <h2>Previous Article</h2>
+                    <p><a href="blog-post-11.html">Progress & Persistence: The March Update</a></p>
+                </div>
+                <div class="nav-group" style="text-align: right;">
+                    <h2>Next Article</h2>
+                    <p></p>
+                </div>
+            </section>
+        </article>
+    </main>
+    <footer>
+        <div class="container" style="display:flex; flex-direction:column; align-items:center; gap: 1rem;">
+            <img src="RBS-logo-small.jpeg" alt="Redbeard Solutions Logo" style="height: 80px; width: 80px; border-radius: 12px; box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);">
+            <p>&copy; 2026 Redbeard Solutions. All rights reserved. | <a href="privacy.html" style="color: var(--text-muted); text-decoration: none;">Privacy Policy</a></p>
+        </div>
+    </footer>
+    <script src="script.js"></script>
+
+<!-- Square Checkout Modal -->
+<div id="square-modal" style="display:none; position:fixed; top:0; left:0; width:100%; height:100%; background:rgba(0,0,0,0.8); z-index:9999; justify-content:center; align-items:center;">
+    <div style="position:relative; width:90%; max-width:500px; height:80vh; background:#fff; border-radius:12px; overflow:hidden; box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.5);">
+        <button id="close-square-modal" onclick="document.getElementById('square-modal').style.display='none'; document.body.style.overflow='';" style="position:absolute; top:10px; right:15px; font-size:2rem; background:none; border:none; cursor:pointer; color:#333; z-index:10000; line-height:1;">&times;</button>
+        <iframe src="https://square.link/u/UMABqVwS?src=embd" style="width:100%; height:100%; border:none; padding-top:40px;"></iframe>
+    </div>
+</div>
+</body>
+</html>
