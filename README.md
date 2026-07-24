@@ -8,7 +8,8 @@
 
 ## Overview
 
-Redbeard Solutions is a veteran-owned technology firm bridging the gap between physical hardware and digital intelligence. From AI-assisted development to luxury smart home integration, we deliver future-proof results.
+Redbeard Solutions is a veteran-owned technology firm delivering practical AI
+automation and commercial IT services for organizations across Tampa Bay.
 
 This website was designed, coded, and deployed using AI-assisted development—a
 demonstration of our commitment to practical technology integration. The
@@ -21,7 +22,7 @@ now managed in Codex.
 
 ### Home Page
 ![Redbeard Solutions Home Page](screenshot_home.png)
-*AI-Driven Solutions for the Modern World homepage*
+*AI automation and commercial IT homepage*
 
 ### Blog Section
 ![Blog Archive](screenshot_blog.png)
@@ -78,12 +79,17 @@ redbeard-solutions/
 ├── blog-post-1.html ...         # Individual blog entries
 ├── style.css                    # Main stylesheet
 ├── script.js                    # Client-side interactivity
+├── favicon.svg                  # Browser icon
+├── sitemap.xml                  # Search-engine URL inventory
+├── robots.txt                   # Search crawler guidance
+├── feed.xml                     # Blog RSS feed
 ├── RBS-logo-small.jpeg          # Site branding
+├── tools/
+│   └── validate-site.mjs        # Dependency-free site checks
 ├── docs/
 │   └── BLOG_PUBLISHING.md       # Repeatable blog workflow
-└── demos/                       # Project demonstrations
-    ├── next-gen-catalyst/       # Forge dashboard demo
-    └── next-gen-impact/         # Impact calculator
+└── assets/
+    └── documents/               # Downloadable public documents
 ```
 
 ---
@@ -95,8 +101,9 @@ redbeard-solutions/
 1. **Create entry:** `blog-post-N.html` (copy the newest post's structure)
 2. **Update navigation:** Link from previous post, add to blog.html index
 3. **Review:** Proofread, check links, and preview affected pages
-4. **Commit and push:** Only when each action is explicitly requested
-5. **Deploy:** Automatic via GitHub Pages after the push to `main`
+4. **Validate:** Run `node tools/validate-site.mjs`
+5. **Commit and push:** Only when each action is explicitly requested
+6. **Deploy:** Automatic via GitHub Pages after the push to `main`
 
 Full workflow: [`docs/BLOG_PUBLISHING.md`](docs/BLOG_PUBLISHING.md)
 

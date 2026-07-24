@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Redbeard Solutions">
+  <rect width="64" height="64" rx="14" fill="#0f172a"/>
+  <path d="M13 15h22c10 0 16 5 16 13 0 6-3 10-9 12l11 10H40L30 41h-5v9H13V15zm12 10v7h10c3 0 5-1 5-4s-2-3-5-3H25z" fill="#f8fafc"/>
+  <path d="M25 41h16l-4 12H29l-4-12z" fill="#ef4444"/>
+</svg>

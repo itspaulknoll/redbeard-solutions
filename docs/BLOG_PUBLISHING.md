@@ -9,9 +9,12 @@ Blog posts are standalone HTML files in the repository root. The archive is
 2. Copy the newest post as the structural starting point.
 3. Update the page title, article heading, publication date, summary, and body.
 4. Keep the shared header, navigation, footer, stylesheet, script, Content
-   Security Policy, and Square modal consistent with the other current pages.
+   Security Policy, direct Square payment link, and page metadata consistent
+   with the other current pages.
 5. Give the new post a useful description in `blog.html` and add it at the top
    of the archive.
+6. Add the post URL and publication date to `sitemap.xml`.
+7. Add the newest article to `feed.xml` and keep the feed ordered newest first.
 
 ## Update Navigation
 
@@ -23,8 +26,11 @@ Blog posts are standalone HTML files in the repository root. The archive is
 ## Review
 
 - Proofread the title, date, excerpt, headings, and links.
+- Confirm the description, canonical URL, Open Graph fields, publication date,
+  and JSON-LD describe the new article accurately.
 - Confirm all local images and documents exist and use relative paths.
 - Check that `blog.html` links to the new post.
+- Run `node tools/validate-site.mjs`.
 - Preview the archive, new post, and adjacent post locally.
 - Check desktop and mobile layouts.
 - Review `git diff` and confirm only intended files changed.

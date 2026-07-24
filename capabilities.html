@@ -1,12 +1,24 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://assets.calendly.com; style-src 'self' 'unsafe-inline' https://assets.calendly.com; img-src 'self' data: https:; connect-src 'self' https:; frame-src 'self' https:;">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://assets.calendly.com; style-src 'self' 'unsafe-inline' https://assets.calendly.com; img-src 'self' data: https:; connect-src 'self' https:; frame-src https://calendly.com https://assets.calendly.com; base-uri 'self'; form-action 'self';">
 
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Capabilities Statement - Redbeard Solutions</title>
-    <link rel="stylesheet" href="style.css">
+    <title>AI &amp; Commercial IT Capabilities | Redbeard Solutions</title>
+    <meta name="description" content="Review Redbeard Solutions capabilities in AI automation, commercial IT infrastructure, cloud, networking, and rapid deployment.">
+    <link rel="canonical" href="https://redbeardtampa.com/capabilities.html">
+    <link rel="icon" href="favicon.svg" type="image/svg+xml">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Redbeard Solutions">
+    <meta property="og:title" content="AI &amp; Commercial IT Capabilities | Redbeard Solutions">
+    <meta property="og:description" content="Review Redbeard Solutions capabilities in AI automation, commercial IT infrastructure, cloud, networking, and rapid deployment.">
+    <meta property="og:url" content="https://redbeardtampa.com/capabilities.html">
+    <meta property="og:image" content="https://redbeardtampa.com/screenshot_home.png">
+    <meta property="og:image:width" content="1600">
+    <meta property="og:image:height" content="663">
+    <meta name="twitter:card" content="summary_large_image">
+    <link rel="stylesheet" href="style.css?v=2026072401">
     <style>
         .cap-container {
             max-width: 1000px;
@@ -131,29 +143,36 @@
     </style>
 </head>
 <body>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
 
-    <header>
-        <nav>
-            <div class="logo" style="display:flex; align-items:center;"><a href="index.html" style="text-decoration:none; color:inherit; display:flex; align-items:center;"><img src="RBS-logo-small.jpeg" alt="Redbeard Solutions" style="height: 32px; width: 32px; margin-right: 12px; border-radius: 6px;"> Redbeard <span style="margin-left:5px; color: var(--accent-color);">Solutions</span></a></div>
-            <ul>
-                <li><a href="index.html#about">About</a></li>
+    <header class="site-header">
+        <nav class="site-nav" aria-label="Primary navigation">
+            <a href="index.html" class="logo">
+                <img src="RBS-logo-small.jpeg" alt="" width="32" height="32">
+                <span>Redbeard <strong>Solutions</strong></span>
+            </a>
+            <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav">
+                <span class="sr-only">Toggle navigation</span>
+                <span class="nav-toggle-icon" aria-hidden="true"></span>
+            </button>
+            <ul id="primary-nav" class="nav-links">
                 <li><a href="index.html#services">Services</a></li>
-                <li><a href="index.html#testimonials">Reviews</a></li>
-                <li><a href="index.html#contact">Contact</a></li>
-                <li><a href="blog.html">Blog</a></li>
-                <li><a href="capabilities.html" style="color: var(--accent-color);">Capabilities</a></li>
+                <li><a href="index.html#case-studies">Case Studies</a></li>
+                <li><a href="capabilities.html" aria-current="page">Capabilities</a></li>
                 <li><a href="team.html">Our Team</a></li>
-                <li><a href="javascript:void(0);" onclick="document.getElementById('square-modal').style.display='flex'; document.body.style.overflow='hidden';" id="nav-pay-action" class="cta-button" data-url="https://square.link/u/UMABqVwS?src=embd" style="padding: 0.5rem 1.2rem; font-size: 0.9rem; background-color: #006aff; color: white;">Pay Now</a></li>
+                <li><a href="blog.html">Blog</a></li>
+                <li><a href="index.html#contact">Contact</a></li>
+                <li><a href="https://square.link/u/UMABqVwS?src=embd" class="pay-link" target="_blank" rel="noopener noreferrer">Pay Now<span class="sr-only"> (opens Square in a new tab)</span></a></li>
             </ul>
         </nav>
     </header>
 
-    <main>
+    <main id="main-content">
         <section class="cap-container">
             <div class="cap-header">
                 <h1>Capability Statement</h1>
                 <p>Redbeard Solutions LLC is a small business delivering practical IT infrastructure, secure automation, and rapid deployment support for government and commercial customers. Co-owned and operated by two U.S. Army veterans, we bring 28 years of combined IT experience to every engagement.</p>
-                <a href="assets/documents/Redbeard_Capability_Statement.pdf" target="_blank" class="cta-button">Download PDF Version</a>
+                <a href="assets/documents/Redbeard_Capability_Statement.pdf" target="_blank" rel="noopener noreferrer" class="cta-button">Download PDF Version<span class="sr-only"> (opens in a new tab)</span></a>
             </div>
 
             <div class="cap-section">
@@ -241,22 +260,35 @@
                 </p>
             </div>
 
+            <div class="cap-cta">
+                <h2>Discuss a Tampa Bay Project</h2>
+                <p>Talk directly with senior technical leadership about AI automation, infrastructure, or a commercial IT initiative.</p>
+                <div class="hero-actions">
+                    <a href="index.html#contact" class="cta-button">Book a Consultation</a>
+                    <a href="tel:+18137040374" class="secondary-button">Call 813-704-0374</a>
+                </div>
+            </div>
+
         </section>
     </main>
 
     <footer>
-        <div class="container" style="display:flex; flex-direction:column; align-items:center; gap: 1rem;">
-            <img src="RBS-logo-small.jpeg" alt="Redbeard Solutions Logo" style="height: 80px; width: 80px; border-radius: 12px; box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);">
-            <p>&copy; 2026 Redbeard Solutions LLC. All rights reserved. | <a href="privacy.html" style="color: var(--text-muted); text-decoration: none;">Privacy Policy</a></p>
+        <div class="container footer-content">
+            <a href="index.html" class="footer-brand">
+                <img src="RBS-logo-small.jpeg" alt="" width="64" height="64" loading="lazy" decoding="async">
+                <span>Redbeard Solutions LLC</span>
+            </a>
+            <div class="footer-contact">
+                <p>Veteran-owned AI automation and commercial IT for Tampa Bay.</p>
+                <p>
+                    <a href="tel:+18137040374">813-704-0374</a>
+                    <span aria-hidden="true">·</span>
+                    <a href="mailto:redbeardtampa@gmail.com">redbeardtampa@gmail.com</a>
+                </p>
+            </div>
+            <p class="footer-legal">&copy; 2026 Redbeard Solutions LLC. All rights reserved. <a href="privacy.html">Privacy Policy</a></p>
         </div>
     </footer>
-
-<!-- Square Checkout Modal -->
-<div id="square-modal" style="display:none; position:fixed; top:0; left:0; width:100%; height:100%; background:rgba(0,0,0,0.8); z-index:9999; justify-content:center; align-items:center;">
-    <div style="position:relative; width:90%; max-width:500px; height:80vh; background:#fff; border-radius:12px; overflow:hidden; box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.5);">
-        <button id="close-square-modal" onclick="document.getElementById('square-modal').style.display='none'; document.body.style.overflow='';" style="position:absolute; top:10px; right:15px; font-size:2rem; background:none; border:none; cursor:pointer; color:#333; z-index:10000; line-height:1;">&times;</button>
-        <iframe src="https://square.link/u/UMABqVwS?src=embd" style="width:100%; height:100%; border:none; padding-top:40px;"></iframe>
-    </div>
-</div>
+    <script src="script.js?v=2026072401"></script>
 </body>
 </html>

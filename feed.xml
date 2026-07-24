@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+  <channel>
+    <title>Redbeard Solutions Blog</title>
+    <link>https://redbeardtampa.com/blog.html</link>
+    <description>Practical articles about AI automation, commercial IT, infrastructure, security, and reliable technology delivery.</description>
+    <language>en-us</language>
+    <lastBuildDate>Fri, 24 Jul 2026 12:00:00 -0400</lastBuildDate>
+    <item>
+      <title>From Telegram to Codex: Migrating an AI-Assisted Website Workflow</title>
+      <link>https://redbeardtampa.com/blog-post-12.html</link>
+      <guid>https://redbeardtampa.com/blog-post-12.html</guid>
+      <pubDate>Fri, 24 Jul 2026 12:00:00 -0400</pubDate>
+      <description>How we preserved a proven GitHub Pages website while moving its AI-assisted development workflow into Codex.</description>
+    </item>
+    <item>
+      <title>Progress &amp; Persistence: The March Update</title>
+      <link>https://redbeardtampa.com/blog-post-11.html</link>
+      <guid>https://redbeardtampa.com/blog-post-11.html</guid>
+      <pubDate>Thu, 19 Mar 2026 12:00:00 -0400</pubDate>
+      <description>An operations update covering infrastructure stability, video pipelines, and identity modernization.</description>
+    </item>
+    <item>
+      <title>From Prototype to Production: The Countryside Forge Journey</title>
+      <link>https://redbeardtampa.com/blog-post-10.html</link>
+      <guid>https://redbeardtampa.com/blog-post-10.html</guid>
+      <pubDate>Mon, 02 Mar 2026 12:00:00 -0500</pubDate>
+      <description>Lessons from moving an AI-assisted project from prototype toward reliable production infrastructure.</description>
+    </item>
+    <item>
+      <title>AI for Main Street: Engineering Solutions for Plant City</title>
+      <link>https://redbeardtampa.com/blog-post-9.html</link>
+      <guid>https://redbeardtampa.com/blog-post-9.html</guid>
+      <pubDate>Wed, 25 Feb 2026 12:00:00 -0500</pubDate>
+      <description>Practical prototypes designed around the needs of farms, vendors, and small businesses.</description>
+    </item>
+    <item>
+      <title>Scaling Up: Infrastructure Tuning and Business Continuity</title>
+      <link>https://redbeardtampa.com/blog-post-8.html</link>
+      <guid>https://redbeardtampa.com/blog-post-8.html</guid>
+      <pubDate>Wed, 25 Feb 2026 11:00:00 -0500</pubDate>
+      <description>Operational improvements in infrastructure tuning, model tiering, and business continuity.</description>
+    </item>
+  </channel>
+</rss>

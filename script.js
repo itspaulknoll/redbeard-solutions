@@ -1,67 +1,60 @@
-document.addEventListener('DOMContentLoaded', function() {
-    // Smooth scrolling for navigation links
-    const navLinks = document.querySelectorAll('nav a');
+document.documentElement.classList.add('js');
 
-    navLinks.forEach(link => {
-        link.addEventListener('click', function(e) {
-            // Only apply smooth scroll for on-page links (those that start with #)
-            if (link.getAttribute('href').startsWith('#')) {
-                e.preventDefault();
-                const targetId = this.getAttribute('href');
-                const targetSection = document.querySelector(targetId);
+document.addEventListener('DOMContentLoaded', () => {
+    const nav = document.querySelector('.site-nav');
+    const toggle = document.querySelector('.nav-toggle');
+    const menu = document.getElementById('primary-nav');
 
-                if (targetSection) {
-                    targetSection.scrollIntoView({
-                        behavior: 'smooth',
-                        block: 'start'
-                    });
-                }
-            }
-        });
+    if (!nav || !toggle || !menu) {
+        return;
+    }
+
+    const closeMenu = ({ returnFocus = false } = {}) => {
+        toggle.setAttribute('aria-expanded', 'false');
+        menu.classList.remove('is-open');
+        document.body.classList.remove('nav-open');
+
+        if (returnFocus) {
+            toggle.focus();
+        }
+    };
+
+    const openMenu = () => {
+        toggle.setAttribute('aria-expanded', 'true');
+        menu.classList.add('is-open');
+        document.body.classList.add('nav-open');
+    };
+
+    toggle.addEventListener('click', () => {
+        if (toggle.getAttribute('aria-expanded') === 'true') {
+            closeMenu();
+        } else {
+            openMenu();
+        }
     });
 
-    // Testimonial Carousel
-    const slides = document.querySelectorAll('.testimonial-slide');
-    if (slides.length > 0) {
-        let currentSlide = 0;
-        const slideInterval = 5000; // Switch every 5 seconds
-
-        function nextSlide() {
-            // Remove active class from current slide
-            slides[currentSlide].classList.remove('active');
-            
-            // Move to next slide
-            currentSlide = (currentSlide + 1) % slides.length;
-            
-            // Add active class to new slide
-            slides[currentSlide].classList.add('active');
+    menu.addEventListener('click', (event) => {
+        if (event.target.closest('a')) {
+            closeMenu();
         }
+    });
 
-        setInterval(nextSlide, slideInterval);
-    }
-    // Square Pay Modal Integration
-    const payBtn = document.getElementById('nav-pay-action');
-    const squareModal = document.getElementById('square-modal');
-    const closeSquareModal = document.getElementById('close-square-modal');
+    document.addEventListener('keydown', (event) => {
+        if (event.key === 'Escape' && toggle.getAttribute('aria-expanded') === 'true') {
+            closeMenu({ returnFocus: true });
+        }
+    });
 
-    if (payBtn && squareModal && closeSquareModal) {
-        payBtn.addEventListener('click', function(e) {
-            e.preventDefault();
-            squareModal.style.display = 'flex';
-            document.body.style.overflow = 'hidden'; // prevent background scrolling
-        });
+    document.addEventListener('click', (event) => {
+        if (toggle.getAttribute('aria-expanded') === 'true' && !nav.contains(event.target)) {
+            closeMenu();
+        }
+    });
 
-        closeSquareModal.addEventListener('click', function() {
-            squareModal.style.display = 'none';
-            document.body.style.overflow = '';
-        });
-
-        // Close when clicking outside the modal content
-        squareModal.addEventListener('click', function(e) {
-            if (e.target === squareModal) {
-                squareModal.style.display = 'none';
-                document.body.style.overflow = '';
-            }
-        });
-    }
+    const desktopQuery = window.matchMedia('(min-width: 981px)');
+    desktopQuery.addEventListener('change', (event) => {
+        if (event.matches) {
+            closeMenu();
+        }
+    });
 });
