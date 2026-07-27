@@ -3,9 +3,16 @@
   <channel>
     <title>Redbeard Solutions Blog</title>
     <link>https://redbeardtampa.com/blog.html</link>
-    <description>Practical articles about AI automation, commercial IT, infrastructure, security, and reliable technology delivery.</description>
+    <description>Practical articles about managed IT, AI automation, infrastructure, security, and reliable technology delivery.</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 24 Jul 2026 12:00:00 -0400</lastBuildDate>
+    <lastBuildDate>Mon, 27 Jul 2026 12:00:00 -0400</lastBuildDate>
+    <item>
+      <title>Managed IT for Small Businesses: Support Before Something Breaks</title>
+      <link>https://redbeardtampa.com/blog-post-13.html</link>
+      <guid>https://redbeardtampa.com/blog-post-13.html</guid>
+      <pubDate>Mon, 27 Jul 2026 12:00:00 -0400</pubDate>
+      <description>Introducing proactive Managed IT support for small businesses, including patching, device visibility, and secure remote assistance.</description>
+    </item>
     <item>
       <title>From Telegram to Codex: Migrating an AI-Assisted Website Workflow</title>
       <link>https://redbeardtampa.com/blog-post-12.html</link>

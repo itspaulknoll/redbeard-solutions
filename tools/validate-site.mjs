@@ -88,7 +88,7 @@ for (const file of htmlFiles) {
 }
 
 const blogIndex = fs.readFileSync(path.join(root, 'blog.html'), 'utf8');
-for (let number = 1; number <= 12; number += 1) {
+for (let number = 1; number <= 13; number += 1) {
     const file = `blog-post-${number}.html`;
     if (!blogIndex.includes(`href="${file}"`)) fail('blog.html', `missing archive link to ${file}`);
 }
