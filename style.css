@@ -511,6 +511,11 @@ section {
     font-weight: 800;
 }
 
+.card .text-link {
+    display: inline-block;
+    margin-top: 1.5rem;
+}
+
 #case-studies {
     background: var(--bg-primary);
 }

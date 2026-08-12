@@ -116,11 +116,12 @@ for (const file of htmlFiles) {
                 current: /\baria-current="page"/.test(match[0])
             }));
         const expectedNav = [
-            { href: 'index.html', label: 'Managed IT', current: file === 'index.html' },
+            { href: file === 'index.html' ? '#services' : 'index.html#services', label: 'Services', current: file === 'index.html' },
+            { href: 'residential.html', label: 'Residential', current: file === 'residential.html' },
+            { href: 'managed-it.html', label: 'Business IT', current: file === 'managed-it.html' },
             { href: 'capabilities.html', label: 'Capabilities', current: file === 'capabilities.html' },
-            { href: 'team.html', label: 'Our Team', current: file === 'team.html' },
-            { href: 'blog.html', label: 'Blog', current: file === 'blog.html' || file.startsWith('blog-post-') },
-            { href: file === 'index.html' ? '#contact' : 'index.html#contact', label: 'Book a Consultation', current: false },
+            { href: 'team.html', label: 'About', current: file === 'team.html' },
+            { href: file === 'index.html' ? '#contact' : 'index.html#contact', label: 'Contact', current: false },
             { href: 'https://square.link/u/UMABqVwS?src=embd', label: 'Pay Now', current: false }
         ];
         if (JSON.stringify(actualNav) !== JSON.stringify(expectedNav)) {

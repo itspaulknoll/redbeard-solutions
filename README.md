@@ -8,8 +8,10 @@
 
 ## Overview
 
-Redbeard Solutions is a veteran-owned technology firm delivering practical AI
-automation and commercial IT services for organizations across Tampa Bay.
+Redbeard Solutions is a veteran-owned technology company providing practical
+residential and business technology services across Tampa Bay. The site covers
+home computers, Wi-Fi, networking, smart home and AV support alongside Managed
+IT, automation, cloud, infrastructure, and advanced commercial capabilities.
 
 This website was designed, coded, and deployed using AI-assisted development—a
 demonstration of our commitment to practical technology integration. The
@@ -22,7 +24,7 @@ now managed in Codex.
 
 ### Home Page
 ![Redbeard Solutions Home Page](screenshot_home.png)
-*AI automation and commercial IT homepage*
+*Residential and business technology services homepage*
 
 ### Blog Section
 ![Blog Archive](screenshot_blog.png)
@@ -75,6 +77,10 @@ redbeard-solutions/
 ├── AGENTS.md                    # Codex project instructions
 ├── DEPLOYMENT.md                # GitHub Pages deployment workflow
 ├── index.html                   # Main landing page
+├── residential.html             # Residential technology services
+├── managed-it.html              # Managed IT services for businesses
+├── capabilities.html            # Advanced commercial/government capabilities
+├── team.html                    # Founders and company background
 ├── blog.html                    # Blog archive/index
 ├── blog-post-1.html ...         # Individual blog entries
 ├── style.css                    # Main stylesheet
