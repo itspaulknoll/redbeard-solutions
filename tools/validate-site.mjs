@@ -181,8 +181,7 @@ for (const file of htmlFiles.filter((name) => /^blog-post-\d+\.html$/.test(name)
 }
 
 const blogIndex = htmlByFile.get('blog.html');
-for (let number = 1; number <= 13; number += 1) {
-    const file = `blog-post-${number}.html`;
+for (const file of htmlFiles.filter((name) => /^blog-post-\d+\.html$/.test(name))) {
     if (!blogIndex.includes(`href="${file}"`)) fail('blog.html', `missing archive link to ${file}`);
 }
 

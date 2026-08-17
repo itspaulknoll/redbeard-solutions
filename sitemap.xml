@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://redbeardtampa.com/</loc>
-    <lastmod>2026-08-12</lastmod>
+    <lastmod>2026-08-17</lastmod>
     <priority>1.0</priority>
   </url>
   <url>
@@ -27,7 +27,7 @@
   </url>
   <url>
     <loc>https://redbeardtampa.com/blog.html</loc>
-    <lastmod>2026-08-12</lastmod>
+    <lastmod>2026-08-17</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
@@ -35,6 +35,7 @@
     <lastmod>2026-07-24</lastmod>
     <priority>0.3</priority>
   </url>
+  <url><loc>https://redbeardtampa.com/blog-post-14.html</loc><lastmod>2026-08-17</lastmod></url>
   <url><loc>https://redbeardtampa.com/blog-post-13.html</loc><lastmod>2026-07-27</lastmod></url>
   <url><loc>https://redbeardtampa.com/blog-post-12.html</loc><lastmod>2026-07-24</lastmod></url>
   <url><loc>https://redbeardtampa.com/blog-post-11.html</loc><lastmod>2026-03-19</lastmod></url>

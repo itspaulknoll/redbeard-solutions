@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://assets.calendly.com; style-src 'self' 'unsafe-inline' https://assets.calendly.com; img-src 'self' data: https:; connect-src 'self' https:; frame-src https://calendly.com https://assets.calendly.com; base-uri 'self'; form-action 'self';">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Modernizing a Custom Time-Tracking Application | Redbeard Solutions</title>
+    <meta name="description" content="See how Redbeard Solutions modernized an internal time tracker with better workflows, reporting, invoicing, portability, and secure access.">
+    <link rel="canonical" href="https://redbeardtampa.com/blog-post-14.html">
+    <link rel="icon" href="favicon.svg" type="image/svg+xml">
+    <meta property="og:type" content="article">
+    <meta property="og:site_name" content="Redbeard Solutions">
+    <meta property="og:title" content="Modernizing a Custom Time-Tracking Application">
+    <meta property="og:description" content="A small-business case study in modernizing an aging internal tool instead of adding another subscription.">
+    <meta property="og:url" content="https://redbeardtampa.com/blog-post-14.html">
+    <meta property="og:image" content="https://redbeardtampa.com/assets/blog/time-tracker-dashboard.jpg">
+    <meta property="og:image:width" content="1425">
+    <meta property="og:image:height" content="891">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta property="article:published_time" content="2026-08-17">
+    <meta property="article:modified_time" content="2026-08-17">
+    <script type="application/ld+json">
+        {
+                "@context": "https://schema.org",
+                "@type": "BlogPosting",
+                "headline": "Modernizing a Custom Time-Tracking Application",
+                "description": "See how Redbeard Solutions modernized an internal time tracker with better workflows, reporting, invoicing, portability, and secure access.",
+                "datePublished": "2026-08-17",
+                "dateModified": "2026-08-17",
+                "mainEntityOfPage": "https://redbeardtampa.com/blog-post-14.html",
+                "image": "https://redbeardtampa.com/assets/blog/time-tracker-dashboard.jpg",
+                "author": {
+                        "@type": "Organization",
+                        "name": "Redbeard Solutions LLC",
+                        "url": "https://redbeardtampa.com/"
+                },
+                "publisher": {
+                        "@type": "Organization",
+                        "name": "Redbeard Solutions LLC",
+                        "logo": {
+                                "@type": "ImageObject",
+                                "url": "https://redbeardtampa.com/RBS-logo-small.jpeg"
+                        }
+                }
+        }
+    </script>
+    <link rel="stylesheet" href="style.css?v=2026081701">
+</head>
+<body>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+
+    <header class="site-header">
+        <nav class="site-nav" aria-label="Primary navigation">
+            <a href="index.html" class="logo">
+                <img src="RBS-logo-small.jpeg" alt="" width="32" height="32">
+                <span>Redbeard <strong>Solutions</strong></span>
+            </a>
+            <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav">
+                <span class="sr-only">Toggle navigation</span>
+                <span class="nav-toggle-icon" aria-hidden="true"></span>
+            </button>
+            <ul id="primary-nav" class="nav-links">
+                <li><a href="index.html#services">Services</a></li>
+                <li><a href="residential.html">Residential</a></li>
+                <li><a href="managed-it.html">Business IT</a></li>
+                <li><a href="capabilities.html">Capabilities</a></li>
+                <li><a href="team.html">About</a></li>
+                <li><a href="index.html#contact">Contact</a></li>
+                <li><a href="https://square.link/u/UMABqVwS?src=embd" class="pay-link" target="_blank" rel="noopener noreferrer">Pay Now<span class="sr-only"> (opens Square in a new tab)</span></a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main id="main-content" class="blog-main">
+        <article class="blog-post">
+            <header>
+                <h1>Modernizing a Custom Time-Tracking Application</h1>
+                <p class="post-meta">Published on <time datetime="2026-08-17">August 17, 2026</time> by <span class="author" rel="author">Redbeard Solutions</span></p>
+            </header>
+            <section class="post-content">
+                <p>Small businesses often outgrow the tools that helped them get started. A spreadsheet becomes difficult to manage, an internal database depends on an aging computer, or a useful custom application becomes harder to maintain. The obvious answer may seem to be another monthly subscription—but replacement is not always the best fit.</p>
+                <p>Sometimes the smarter investment is to preserve what already works, improve what does not, and modernize the system around the way the business actually operates. Redbeard Solutions recently completed that process for our own internal time-tracking application.</p>
+
+                <figure class="post-figure post-figure-featured">
+                    <img src="assets/blog/time-tracker-dashboard.jpg" alt="Redbeard Time Tracker dashboard showing time totals, unbilled value, filters, and recent work entries" width="1425" height="891" decoding="async">
+                    <figcaption>The modern dashboard turns daily work, billing status, and searchable records into one clear view.</figcaption>
+                </figure>
+
+                <h2>Starting With a Useful Internal Tool</h2>
+                <p>The original application ran on a Linux virtual machine and already handled a real business need. It tracked customers, projects, work hours, billing status, mileage, and related charges. That made it valuable—but its age and deployment model made future maintenance more difficult than it needed to be.</p>
+                <p>Rather than force the business into a generic product, we treated the project as a modernization case study: understand the proven workflow, retain the useful parts, and rebuild the surrounding experience with a simpler, maintainable foundation.</p>
+                <p>The completed application uses Node.js and Express to run the service, with SQLite providing a compact, dependable database. In plain language, that means the application has a widely supported foundation without requiring a complicated database server or a new cloud subscription.</p>
+
+                <h2>Making Daily Time and Mileage Work Easier</h2>
+                <p>Time entry is now structured around how work is actually recorded. A user can select a customer and project, enter hours or use quick-time choices, record notes, apply a billing rate, and set the billing status. Search and filters make it easier to find entries by customer, project, date, or status.</p>
+
+                <figure class="post-figure">
+                    <img src="assets/blog/time-entry-workflow.jpg" alt="Add-time form with customer, project, date, hours, notes, billing rate, and invoice-status fields" width="1425" height="891" loading="lazy" decoding="async">
+                    <figcaption>A guided time-entry workflow keeps the details needed for billing together from the start.</figcaption>
+                </figure>
+
+                <p>Mileage and related charges are part of the same operating picture, so travel connected to customer work does not have to live in a separate spreadsheet or handwritten note. The result is less re-entry, fewer missing details, and a cleaner path from completed work to accurate billing.</p>
+
+                <h2>Organizing Customers and Projects</h2>
+                <p>Customer and project management is now a structured part of the application. Names stay consistent, projects remain connected to the correct customer, and default billing rates can reduce repetitive entry. Records can also be archived without erasing useful history.</p>
+
+                <figure class="post-figure">
+                    <img src="assets/blog/customer-project-management.jpg" alt="Customer and project management screen with search, billing-rate details, project rows, and archive controls" width="1425" height="891" loading="lazy" decoding="async">
+                    <figcaption>Structured customer and project records keep names, rates, and work history organized.</figcaption>
+                </figure>
+
+                <p>These improvements may sound simple, but they address a common small-business problem: inconsistent information quietly creates extra work. A focused internal system can remove that friction without asking employees to adapt to features they do not need.</p>
+
+                <h2>From Work Records to Billing</h2>
+                <p>The reporting workflow brings time, mileage, labor value, and related charges together. Reports can be filtered before export, with totals available by customer and project. Detailed CSV exports support line-by-line review, while summary CSV exports provide a cleaner rollup for accounting or analysis.</p>
+                <p>The application can also generate PDF invoices directly from the selected report. That shortens the path between reviewing work and preparing a customer-ready document, while keeping the source records available for verification.</p>
+
+                <figure class="post-figure">
+                    <img src="assets/blog/reports-csv-export.jpg" alt="Billing report with customer, project, status, and date filters plus detailed CSV, summary CSV, and PDF invoice options" width="1425" height="891" loading="lazy" decoding="async">
+                    <figcaption>One filtered report can produce detailed data, summary totals, or a PDF invoice.</figcaption>
+                </figure>
+
+                <h2>Containerized for Portability</h2>
+                <p>We packaged the application in a container—a self-contained way to bundle the software and the environment it needs to run. This makes deployment more consistent, simplifies maintenance, and reduces dependence on the setup of one particular computer or virtual machine.</p>
+                <p>Containerization also keeps future options open. This deployment uses Home Assistant because it fits our internal environment, but Home Assistant is not a requirement for customer modernization projects. The right destination could be an existing server, a small office appliance, a private cloud environment, or another platform suited to the business.</p>
+
+                <h2>A Completed, Secure Deployment</h2>
+                <p>The modernized time tracker is now running as a Home Assistant app. Home Assistant Ingress protects access by placing the application behind Home Assistant's authenticated interface instead of exposing it directly. The app starts automatically with the host, and watchdog monitoring can restart it if the process stops unexpectedly.</p>
+                <p>Remote access is restricted through Tailscale, a private encrypted network that connects approved devices. This allows authorized access away from the office without making the application openly reachable from the public internet.</p>
+
+                <figure class="post-figure">
+                    <img src="assets/blog/home-assistant-secure-deployment.png" alt="Home Assistant app page showing the Redbeard Time Tracker running with Ingress, start-on-boot, and watchdog enabled" width="1834" height="858" loading="lazy" decoding="async">
+                    <figcaption>The completed deployment is running with protected access, automatic startup, and watchdog monitoring.</figcaption>
+                </figure>
+
+                <h2>AI Assistance With Human Oversight</h2>
+                <p>AI-assisted development accelerated portions of the work, including drafting, repetitive implementation tasks, and rapid iteration. It did not replace engineering responsibility. Requirements, architecture, testing, security, deployment, and final technical decisions remained under experienced human oversight.</p>
+                <p>That distinction matters. AI can help a capable team move faster, but useful business software still depends on understanding the workflow, choosing sensible tradeoffs, protecting access, validating the result, and taking responsibility for what reaches production.</p>
+
+                <h2>Modernization for Small Businesses</h2>
+                <p>This project is not a commercial time-tracking product for sale. It is evidence of what Redbeard Solutions can do when an organization has a useful system that no longer fits its needs. The same approach can apply to aging internal applications, sprawling spreadsheets, small databases, duplicate data entry, and repetitive manual processes.</p>
+                <p>A modernization project might improve the existing tool, connect systems that do not communicate, automate a repeated task, or replace only the fragile pieces. The goal is not to add technology for its own sake. It is to make the business process more reliable, maintainable, and useful.</p>
+
+                <h2>Start the Conversation</h2>
+                <p>Does your business rely on an aging internal application, spreadsheet, database, or repetitive manual process? Redbeard Solutions can help you evaluate what should be modernized, automated, or integrated. <a href="index.html#contact" class="text-link">Contact us to start the conversation.</a></p>
+            </section>
+            <section class="post-navigation-reader-safe">
+                <div class="nav-group">
+                    <h2>Previous Article</h2>
+                    <p><a href="blog-post-13.html">Managed IT for Small Businesses: Support Before Something Breaks</a></p>
+                </div>
+                <div class="nav-group" style="text-align: right;">
+                    <h2>Next Article</h2>
+                    <p></p>
+                </div>
+            </section>
+        </article>
+    </main>
+
+    <footer>
+        <div class="container footer-content">
+            <a href="index.html" class="footer-brand">
+                <img src="RBS-logo-small.jpeg" alt="" width="64" height="64" loading="lazy" decoding="async">
+                <span>Redbeard Solutions LLC</span>
+            </a>
+            <div class="footer-contact">
+                <p>Veteran-owned residential and business technology services for Tampa Bay.</p>
+                <p>
+                    <a href="tel:+18137040374">813-704-0374</a>
+                    <span aria-hidden="true">·</span>
+                    <a href="mailto:redbeardtampa@gmail.com">redbeardtampa@gmail.com</a>
+                </p>
+            </div>
+            <p class="footer-legal">&copy; 2026 Redbeard Solutions LLC. All rights reserved. <a href="privacy.html">Privacy Policy</a> · <a href="blog.html">Blog</a></p>
+        </div>
+    </footer>
+    <script src="script.js?v=2026072401"></script>
+</body>
+</html>
