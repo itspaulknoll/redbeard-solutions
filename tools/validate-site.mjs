@@ -121,6 +121,7 @@ for (const file of htmlFiles) {
             { href: 'managed-it.html', label: 'Business IT', current: file === 'managed-it.html' },
             { href: 'capabilities.html', label: 'Capabilities', current: file === 'capabilities.html' },
             { href: 'team.html', label: 'About', current: file === 'team.html' },
+            { href: 'blog.html', label: 'Blog', current: file === 'blog.html' || file.startsWith('blog-post-') },
             { href: file === 'index.html' ? '#contact' : 'index.html#contact', label: 'Contact', current: false },
             { href: 'https://square.link/u/UMABqVwS?src=embd', label: 'Pay Now', current: false }
         ];
