@@ -601,13 +601,36 @@ section {
 }
 
 .testimonial {
+    position: relative;
     display: flex;
     flex-direction: column;
+    overflow: hidden;
     margin: 0;
     padding: 2rem;
 }
 
+.testimonial::before {
+    position: absolute;
+    top: -0.5rem;
+    right: 1rem;
+    color: rgba(148, 163, 184, 0.1);
+    content: "“";
+    font-family: Georgia, serif;
+    font-size: 7rem;
+    line-height: 1;
+    pointer-events: none;
+}
+
+.testimonial-rating {
+    position: relative;
+    margin-bottom: 1rem;
+    color: #fbbf24;
+    font-size: 0.95rem;
+    letter-spacing: 0.12em;
+}
+
 .testimonial blockquote {
+    position: relative;
     flex: 1;
     margin: 0 0 1.5rem;
     color: var(--text-main);
@@ -626,6 +649,9 @@ section {
 }
 
 .testimonial figcaption a {
+    display: inline-flex;
+    gap: 0.4rem;
+    align-items: center;
     padding: 0.2rem 0.55rem;
     border: 1px solid var(--border-interactive);
     border-radius: 999px;
@@ -639,6 +665,29 @@ section {
 .testimonial figcaption a:hover {
     border-color: var(--accent-text);
     color: var(--accent-text);
+}
+
+.testimonial-source-mark {
+    display: inline-grid;
+    width: 1.25rem;
+    height: 1.25rem;
+    place-items: center;
+    border-radius: 50%;
+    color: #ffffff;
+    font-size: 0.72rem;
+    font-weight: 900;
+    line-height: 1;
+    text-transform: none;
+}
+
+.testimonial-source-thumbtack {
+    background: #009fd9;
+}
+
+.testimonial-source-facebook {
+    background: #1877f2;
+    font-family: Arial, sans-serif;
+    font-size: 0.9rem;
 }
 
 #contact {
