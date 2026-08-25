@@ -667,6 +667,10 @@ section {
     font-size: 0.98rem;
 }
 
+.contact-option-featured {
+    grid-column: 2;
+}
+
 .calendar-wrap {
     min-width: 0;
     max-width: 1040px;
@@ -684,7 +688,7 @@ section {
 
 .calendar-disclosure {
     max-width: 1040px;
-    margin-inline: auto;
+    margin: 0 auto 2rem;
 }
 
 .calendar-disclosure summary {
@@ -1276,6 +1280,10 @@ pre.diagram-wrap {
     .contact-options,
     .about-layout {
         grid-template-columns: 1fr;
+    }
+
+    .contact-option-featured {
+        grid-column: auto;
     }
 
     .footer-content {
