@@ -601,11 +601,14 @@ section {
 }
 
 .testimonial {
+    display: flex;
+    flex-direction: column;
     margin: 0;
     padding: 2rem;
 }
 
 .testimonial blockquote {
+    flex: 1;
     margin: 0 0 1.5rem;
     color: var(--text-main);
     font-size: 1.12rem;
@@ -613,9 +616,29 @@ section {
 }
 
 .testimonial figcaption {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.55rem;
+    align-items: center;
     color: var(--accent-text);
     font-size: 0.86rem;
     font-weight: 750;
+}
+
+.testimonial figcaption a {
+    padding: 0.2rem 0.55rem;
+    border: 1px solid var(--border-interactive);
+    border-radius: 999px;
+    color: var(--text-main);
+    font-size: 0.72rem;
+    letter-spacing: 0.05em;
+    text-decoration: none;
+    text-transform: uppercase;
+}
+
+.testimonial figcaption a:hover {
+    border-color: var(--accent-text);
+    color: var(--accent-text);
 }
 
 #contact {
