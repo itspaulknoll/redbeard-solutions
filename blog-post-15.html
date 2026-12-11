@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://assets.calendly.com; style-src 'self' 'unsafe-inline' https://assets.calendly.com; img-src 'self' data: https:; connect-src 'self' https:; frame-src https://calendly.com https://assets.calendly.com; base-uri 'self'; form-action 'self';">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>How We Modernized a Home Theater Around a 2009 TV | Redbeard Solutions</title>
+    <meta name="description" content="We kept our 2009 Samsung TV and used Home Assistant to switch between Apple TV, a laptop and Sonos with one tap. Here’s what it took to make that work.">
+    <link rel="canonical" href="https://redbeardtampa.com/blog-post-15.html">
+    <link rel="icon" href="favicon.svg" type="image/svg+xml">
+    <meta property="og:type" content="article">
+    <meta property="og:site_name" content="Redbeard Solutions">
+    <meta property="og:title" content="How We Modernized a Home Theater Around a 2009 TV">
+    <meta property="og:description" content="We kept our 2009 Samsung TV and used Home Assistant to switch between Apple TV, a laptop and Sonos with one tap. Here’s what it took to make that work.">
+    <meta property="og:url" content="https://redbeardtampa.com/blog-post-15.html">
+    <meta property="og:image" content="https://redbeardtampa.com/assets/blog/legacy-av-controls.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="760">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta property="article:published_time" content="2026-12-11">
+    <meta property="article:modified_time" content="2026-12-11">
+    <script type="application/ld+json">
+        {
+                "@context": "https://schema.org",
+                "@type": "BlogPosting",
+                "headline": "How We Modernized a Home Theater Around a 2009 TV",
+                "description": "We kept our 2009 Samsung TV and used Home Assistant to switch between Apple TV, a laptop and Sonos with one tap. Here’s what it took to make that work.",
+                "datePublished": "2026-12-11",
+                "dateModified": "2026-12-11",
+                "mainEntityOfPage": "https://redbeardtampa.com/blog-post-15.html",
+                "image": "https://redbeardtampa.com/assets/blog/legacy-av-controls.png",
+                "author": {
+                        "@type": "Organization",
+                        "name": "Redbeard Solutions LLC",
+                        "url": "https://redbeardtampa.com/"
+                },
+                "publisher": {
+                        "@type": "Organization",
+                        "name": "Redbeard Solutions LLC",
+                        "logo": {
+                                "@type": "ImageObject",
+                                "url": "https://redbeardtampa.com/RBS-logo-small.jpeg"
+                        }
+                }
+        }
+    </script>
+    <link rel="stylesheet" href="style.css?v=2026081701">
+</head>
+<body>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+
+    <header class="site-header">
+        <nav class="site-nav" aria-label="Primary navigation">
+            <a href="index.html" class="logo">
+                <img src="RBS-logo-small.jpeg" alt="" width="32" height="32">
+                <span>Redbeard <strong>Solutions</strong></span>
+            </a>
+            <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav">
+                <span class="sr-only">Toggle navigation</span>
+                <span class="nav-toggle-icon" aria-hidden="true"></span>
+            </button>
+            <ul id="primary-nav" class="nav-links">
+                <li><a href="index.html#services">Services</a></li>
+                <li><a href="residential.html">Residential</a></li>
+                <li><a href="managed-it.html">Business IT</a></li>
+                <li><a href="capabilities.html">Capabilities</a></li>
+                <li><a href="team.html">About</a></li>
+                <li><a href="blog.html" aria-current="page">Blog</a></li>
+                <li><a href="index.html#contact">Contact</a></li>
+                <li><a href="https://square.link/u/UMABqVwS?src=embd" class="pay-link" target="_blank" rel="noopener noreferrer">Pay Now<span class="sr-only"> (opens Square in a new tab)</span></a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main id="main-content" class="blog-main">
+        <article class="blog-post">
+            <header>
+                <h1>How We Modernized a Home Theater Around a 2009 TV</h1>
+                <p class="post-meta">Published on <time datetime="2026-12-11">December 11, 2026</time> by <span class="author" rel="author">Redbeard Solutions</span></p>
+            </header>
+            <section class="post-content">
+                <p>We wanted anyone in the room to be able to switch between Apple TV, a laptop and Sonos with one tap. Our 2009 Samsung TV still had a good picture, and we liked the sound of our Denon receiver. Could we make the whole home theater easier to use without replacing either one?</p>
+                <p>As part of our in-house R&amp;D at Redbeard Solutions, we built a single dashboard for the room using Home Assistant. Tap <strong>Watch MacBook</strong> or <strong>Play Sonos</strong> and the software handles power and input selection. You no longer have to remember that the laptop uses the receiver’s <strong>Game</strong> input or that Sonos uses <strong>CD</strong>.</p>
+
+                <h2>What Happens When You Tap Watch MacBook?</h2>
+                <p>To see what’s behind one button, follow the picture from the laptop to the screen. The Denon AVR-S960H selects its Game input, plays the audio through the speakers and sends the picture to HDMI 1 on the Samsung UN55B7000. Even a brand-new TV would still need the receiver on the right input.</p>
+                <p>We knew from an <a href="blog-post-2.html" class="text-link">earlier Home Assistant experiment</a> that we could control the Denon’s volume over the network. We could select its input the same way. The harder question was how to wake a TV from 2009 and tell it which input to use.</p>
+                <p>The answer was a small port on the Samsung labeled EX-LINK. We wrote a Home Assistant integration that sends commands through that port using RS-232, a serial communication standard. Once we verified power and HDMI selection on the TV, we combined those commands with the receiver controls in a single script.</p>
+                <p>We put Watch MacBook alongside Watch Apple TV, Watch Fire TV and Play Sonos on our Entertainment Center and Home Command Center dashboards. Starting with everything off was the easy case. Switching from one activity to another exposed a flaw in our approach.</p>
+
+                <h2>Why Did the TV Turn Off and Right Back On?</h2>
+                <p>For the holidays, we’d built a routine called <strong>Christmas Mode</strong>. It plays a fireplace video on the Samsung while Sonos supplies the music through the Denon. The TV can play video directly over the network using DLNA, which leaves the receiver free to handle a separate audio source.</p>
+
+                <figure class="post-figure post-figure-featured">
+                    <img src="assets/blog/legacy-av-controls.png" alt="Home Assistant uses RS-232 for Samsung power and HDMI selection, DLNA for fireplace video, and network commands for Denon source and audio settings." width="1200" height="760" decoding="async">
+                    <figcaption>Christmas Mode uses all three connections. Home Assistant turns on the TV, starts the fireplace video and selects the receiver input connected to Sonos.</figcaption>
+                </figure>
+
+                <p>When we switched from the fireplace to the MacBook, the screen went dark. The automation log showed why. Christmas Mode had saved the state of the room before it started. Both the TV and receiver had been off, so the shutdown script put them back in standby. Watch MacBook promptly turned them on again.</p>
+                <p>We found the same mistake in the music controls. Choosing Play Sonos while a song was already playing caused one script to stop the music and the next to start it again.</p>
+                <p>We changed the scripts so the next activity decides what stays on. Watch MacBook keeps the TV and receiver on and switches inputs. Play Sonos puts the TV in standby and leaves the current track and queue alone. The revised scripts passed configuration checks and simulated tests. We still need to confirm both transitions with the fireplace and music playing in the room.</p>
+
+                <h2>What We’re Still Testing</h2>
+                <p>Other devices get a say in the input selection, too. We’ve seen the receiver switch back to Apple TV after we selected Sonos. HDMI-CEC allows devices to request changes over the HDMI cable. Christmas Mode now checks for a late switch and can reselect Sonos. We’re testing how reliably it recovers as devices wake up in different orders.</p>
+                <p>We also wanted to hear movie dialogue without having to turn the volume back down for every action scene. Our custom Audio Controls dashboard lets us adjust the center channel, which carries much of the dialogue, and use dynamic range compression to narrow the gap between quiet and loud passages. We verified that the Denon applies both settings. Finding the right balance takes more listening.</p>
+
+                <h2>What the Upgrade Changed</h2>
+                <p>The laptop still uses HDMI 1 on the Samsung and Game on the Denon. The difference is that Home Assistant now remembers those details for everyone who uses the room. We kept both pieces of equipment and can keep refining the controls as we test long-term reliability.</p>
+                <p>If you’re <a href="residential.html" class="text-link">planning a home theater upgrade</a>, start with the task that sends you looking for a second remote. Try it with everything off, then try it while something else is playing. That second test caught a problem we could fix in our scripts. Replacing the screen would have left us with the same problem.</p>
+                <section class="post-navigation-reader-safe">
+                    <section class="nav-group" style="padding: 0;">
+                        <h2 style="margin-top: 0;">Previous Article</h2>
+                        <p>For another example of keeping a useful system in service, read <a href="blog-post-14.html">Modernizing a Custom Time-Tracking Application</a>.</p>
+                    </section>
+                </section>
+            </section>
+        </article>
+    </main>
+
+    <footer>
+        <div class="container footer-content">
+            <a href="index.html" class="footer-brand">
+                <img src="RBS-logo-small.jpeg" alt="" width="64" height="64" loading="lazy" decoding="async">
+                <span>Redbeard Solutions LLC</span>
+            </a>
+            <div class="footer-contact">
+                <p>Veteran-owned residential and business technology services for Tampa Bay.</p>
+                <p>
+                    <a href="tel:+18137040374">813-704-0374</a>
+                    <span aria-hidden="true">·</span>
+                    <a href="mailto:paul@redbeardtampa.com">paul@redbeardtampa.com</a>
+                </p>
+                <p class="footer-social" aria-label="Social and business profiles"><a href="https://www.facebook.com/RedbeardSolutions" target="_blank" rel="noopener noreferrer" aria-label="Facebook (opens in a new tab)">Facebook</a><span aria-hidden="true">·</span><a href="https://www.instagram.com/redbeardtampa/" target="_blank" rel="noopener noreferrer" aria-label="Instagram (opens in a new tab)">Instagram</a><span aria-hidden="true">·</span><a href="https://www.google.com/maps/search/?api=1&amp;query=Redbeard%20Solutions%20Plant%20City%20FL" target="_blank" rel="noopener noreferrer" aria-label="Google Business (opens in a new tab)">Google Business</a><span aria-hidden="true">·</span><a href="https://www.linkedin.com/in/paul-knoll" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn (opens in a new tab)">LinkedIn</a><span aria-hidden="true">·</span><a href="https://www.thumbtack.com/fl/plant-city/computer-repair/redbeard-solutions-llc/service/503460844431720464" target="_blank" rel="noopener noreferrer" aria-label="Thumbtack (opens in a new tab)">Thumbtack</a></p>
+            </div>
+            <p class="footer-legal">&copy; 2026 Redbeard Solutions LLC. All rights reserved. <a href="privacy.html">Privacy Policy</a> · <a href="blog.html">Blog</a></p>
+        </div>
+    </footer>
+    <script src="script.js?v=2026072401"></script>
+</body>
+</html>

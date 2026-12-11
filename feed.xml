@@ -5,7 +5,14 @@
     <link>https://redbeardtampa.com/blog.html</link>
     <description>Practical articles about home and business technology, Managed IT, networking, smart systems, automation, infrastructure, and security.</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 17 Aug 2026 12:00:00 -0400</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 18:37:21 -0500</lastBuildDate>
+    <item>
+      <title>How We Modernized a Home Theater Around a 2009 TV</title>
+      <link>https://redbeardtampa.com/blog-post-15.html</link>
+      <guid>https://redbeardtampa.com/blog-post-15.html</guid>
+      <pubDate>Fri, 11 Dec 2026 18:37:21 -0500</pubDate>
+      <description>We kept our 2009 Samsung TV and used Home Assistant to switch between Apple TV, a laptop and Sonos with one tap. Here’s what it took to make that work.</description>
+    </item>
     <item>
       <title>Modernizing a Custom Time-Tracking Application</title>
       <link>https://redbeardtampa.com/blog-post-14.html</link>
